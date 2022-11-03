@@ -1,3 +1,3 @@
 <ul>
-<li>test1</li>
-<li>test2</li>
+<li>[Home](wiki/Home)</li>
+<li>[test](wiki/test)</li>
