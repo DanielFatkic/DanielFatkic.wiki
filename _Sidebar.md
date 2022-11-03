@@ -5,8 +5,8 @@
         <ul>
             <li><a href="wiki/./seoessentials">SEO Essentials</a>
                 <ul>
-                    <li><a href="wiki/./seoessentials_install">Installation</a></li>
-                    <li><a href="wiki/./seoessentials_google">Google Search Console</a></li>
+                    <li><a href="seoessentials_install">Installation</a></li>
+                    <li><a href="wiki/./Google-Search-Console-Setup">Google Search Console</a></li>
                 </ul>
             </li>
             <li><a href="wiki/./membersegments">Member Segments</a>
